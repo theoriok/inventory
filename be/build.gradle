@@ -20,7 +20,7 @@ ext {
     jacocoVersion = '0.8.16'
     flywayVersion = '13.11.1'
     annotationsVersion = '26.1.0'
-    checkstyleVersion = "14.3.0"
+    checkstyleVersion = "14.5.0"
     pmdVersion = '7.28.0'
 }
 
