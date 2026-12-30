@@ -2720,9 +2720,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"antd@npm:6.7.3":
-  version: 6.7.3
-  resolution: "antd@npm:6.7.3"
+"antd@npm:6.7.5":
+  version: 6.7.5
+  resolution: "antd@npm:6.7.5"
   dependencies:
     "@ant-design/colors": "npm:^8.0.1"
     "@ant-design/cssinjs": "npm:~2.1.2"
@@ -2771,11 +2771,10 @@ __metadata:
     clsx: "npm:^2.1.1"
     dayjs: "npm:^1.11.11"
     scroll-into-view-if-needed: "npm:^3.2.1"
-    throttle-debounce: "npm:^5.0.2"
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10c0/771618c37b8164ee39d13bbe0e0282d40b76814770306134b78f6dda7d6d14d8db2d8996b3af9bcaff97c573013e55920e09f265ef803db255c9c2a0caabfdf2
+  checksum: 10c0/108ab944b23ed5966c75d3968b872ef1c8e7b1bedab54740e0c46a7f7b276706e996fecaab3a1bc32086178d702c525ef25fe8f2681d909daa59a54c554a33b1
   languageName: node
   linkType: hard
 
@@ -3866,7 +3865,7 @@ __metadata:
     "@types/react-dom": "npm:19.3.0"
     "@vitejs/plugin-react": "npm:6.3.1"
     "@vitest/coverage-v8": "npm:5.0.5"
-    antd: "npm:6.7.3"
+    antd: "npm:6.7.5"
     axios: "npm:1.21.1"
     eslint: "npm:10.16.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
@@ -5248,7 +5247,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"throttle-debounce@npm:^5.0.0, throttle-debounce@npm:^5.0.2":
+"throttle-debounce@npm:^5.0.0":
   version: 5.0.2
   resolution: "throttle-debounce@npm:5.0.2"
   checksum: 10c0/9a10ac51400b353562770721718486847adb5d7287c94a0c0d47df5326e8d47e5d92fcb74dac53d6734efb9344a2d46d68c7f996c2d0aedfd11446522e4bb356
