@@ -21,7 +21,7 @@ ext {
     flywayVersion = '13.11.1'
     annotationsVersion = '26.1.0'
     checkstyleVersion = "14.6.0"
-    pmdVersion = '7.28.0'
+    pmdVersion = '7.31.0'
 }
 
 allprojects {
